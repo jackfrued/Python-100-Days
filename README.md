@@ -949,7 +949,7 @@ Python在以下领域都有用武之地。
    - [RESTful API设计指南](http://www.ruanyifeng.com/blog/2014/05/restful_api.html)
    - [RESTful API最佳实践](http://www.ruanyifeng.com/blog/2018/10/restful-api-best-practices.html)
 2. API接口文档的撰写
-   - [RAP2](http://rap2.taobao.org/)
+   - [RAP2](https://github.com/thx/rap2-delos)
    - [YAPI](http://yapi.demo.qunar.com/)
 3. [django-REST-framework](https://www.django-rest-framework.org/)的应用
 
